@@ -1,0 +1,11 @@
+Python (3.x) - The core programming language powering the logic.
+Flask - The lightweight web framework used to create the REST API and serve the web pages.
+Pandas - A powerful data manipulation library used here to process your transactions, organize categories automatically, and group expenses by month.
+Scikit-Learn - Used to train a Linear Regression machine learning model that predicts your next month's expenses based on historical patterns.
+CSV files - The application's database system. It's lightweight and permanently stores your financial state locally cleanly without requiring a full SQL server installation.
+Frontend (User Interface)
+Vanilla HTML5 - Provides the single-page application structure natively.
+Vanilla CSS3 - Powers all of the modern styling, floating layout, native dark mode, dynamic hover animations, and the trendy "Glassmorphism" effect. It requires zero compilation.
+Vanilla JavaScript (ES6) - Handles asynchronous Data fetching containing the Async/Await pattern to pull JSON packets from your Flask API in the background seamlessly.
+Chart.js - The rendering engine that draws the highly interactive Doughnut and Bar charts smoothly in your browser window.
+Google Fonts - Handles modern typography using the sleek Inter font for readability and Outfit font for headers and numbers!
